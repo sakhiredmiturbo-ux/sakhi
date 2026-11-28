@@ -1,0 +1,6 @@
+{
+  "name": "Sakhi Era Songs",
+  "description": "Ultra-premium global music streaming & offline personal audio player by S-King featuring full-length open-source audio streaming, artist hubs, real-time visualizers, and 3D/8D/16D spatial audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
